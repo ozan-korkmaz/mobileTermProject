@@ -1,0 +1,74 @@
+name: zinciri_kirma
+description: Alışkanlık takibi ve görev yönetimi uygulaması
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase
+  supabase_flutter: ^2.8.4
+
+  # State Management
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+
+  #.env dosyası için
+  flutter_dotenv: ^5.2.1
+
+  # Navigation
+  go_router: ^15.1.2
+
+  #takvime ekleme
+  device_calendar: ^4.3.0
+
+  #izinler için
+  permission_handler: ^11.3.1
+
+  # Local bildirimler
+  flutter_local_notifications: ^18.0.1
+
+  #hava durumu verisi çekmek için
+  http: ^1.4.0
+  # Takvim
+  table_calendar: ^3.2.0
+
+  # Grafikler
+  fl_chart: ^0.70.2
+
+  # Animasyon
+  flutter_animate: ^4.5.2
+  lottie: ^3.3.1
+
+  # UI
+  google_fonts: ^6.3.3
+  iconsax: ^0.0.8
+  gap: ^3.0.1
+  shimmer: ^3.0.0
+
+  # Local storage
+  shared_preferences: ^2.5.3
+  flutter_secure_storage: ^9.2.4
+
+  # Yardımcılar
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  logger: ^2.5.0
+  connectivity_plus: ^6.1.4
+  package_info_plus: ^8.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/images/
+    - assets/animations/
